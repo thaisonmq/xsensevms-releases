@@ -2,4 +2,6 @@
 
 Các bản cài đặt Android của ứng dụng XsenseVMS.
 
-Tải file `.apk` ở [bản mới nhất](../../releases/latest). Ứng dụng đã cài sẽ tự báo khi có bản mới.
+**[Tải bản mới nhất (XsenseVMS-latest.apk)](https://github.com/thaisonmq/xsensevms-releases/releases/latest/download/XsenseVMS-latest.apk)**
+
+Ứng dụng đã cài sẽ tự báo khi có bản mới.
